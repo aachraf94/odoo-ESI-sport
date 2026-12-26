@@ -1,5 +1,9 @@
 # Sport ESI 🏋️‍♂️
 
+![Odoo](https://img.shields.io/badge/Odoo-714B67?logo=odoo&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+[![Licence LGPL-3](https://img.shields.io/badge/licence-LGPL--3-blue)](LICENSE)
+
 Un module Odoo pour la gestion des séances sportives à l'ESI (École Supérieure d'Informatique).
 
 ## Description 📝
@@ -34,14 +38,14 @@ Un module Odoo pour la gestion des séances sportives à l'ESI (École Supérieu
 
 1. **Copie des fichiers**
    ```bash
-   # Copiez le dossier du module dans le répertoire addons d'Odoo
-   cp -r sport_esi /chemin/vers/odoo/addons/
+   # Clonez le module dans le répertoire addons d'Odoo
+   git clone https://github.com/aachraf94/odoo-ESI-sport.git /chemin/vers/odoo/addons/sport_esi
    ```
 
 2. **Mise à jour de la base de données**
    ```bash
-   # Redémarrez le serveur et mettez à jour le module
-   odoo -u sport_esi --db votre_base_de_donnees
+   # Redémarrez le serveur et installez le module
+   odoo -i sport_esi -d votre_base_de_donnees
    ```
 
 ## Configuration ⚙️
@@ -71,3 +75,7 @@ Le module offre plusieurs vues pour une gestion optimale :
 
 Pour toute question ou problème :
 - Créez une issue sur ce repository
+
+## Licence 📜
+
+[LGPL-3](LICENSE)

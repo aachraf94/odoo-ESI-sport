@@ -11,9 +11,9 @@
     'license': 'LGPL-3',
     'depends': ['base', 'calendar'],
     'data': [
-        'security\sport_security.xml',
-        'security\ir.model.access.csv',
-        'views\sport_views.xml',  
+        'security/sport_security.xml',
+        'security/ir.model.access.csv',
+        'views/sport_views.xml',  
     ],
     'demo': [
         'demo/sport_demo.xml',
